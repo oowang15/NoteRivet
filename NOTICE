@@ -1,0 +1,10 @@
+NoteRivet
+Copyright 2026 The NoteRivet contributors
+
+NoteRivet is distributed under the Apache License, Version 2.0.
+See LICENSE for the terms.
+
+This source distribution does not include third-party dependency sources
+or compiled binaries. Dependencies resolved from Cargo.lock retain their
+own licenses. The bundled SQLite engine used at build time is in the
+public domain. Its Rust bindings are separately licensed.
